@@ -1,19 +1,19 @@
 {
-    "version": "1.17.0",
+    "version": "1.18.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/reidransom/jigyll/releases/download/v1.17.0/jigyll-Windows-x86-64v1.zip",
+            "url": "https://github.com/reidransom/jigyll/releases/download/v1.18.0/jigyll-Windows-x86-64v1.zip",
             "bin": [
                 "jigyll.exe"
             ],
-            "hash": "7be658a921322d6cd92c3099911b1de9eb1397853545bc73d62ac6392a65ef52"
+            "hash": "539c876d472e183801770da50b90d790571cbfc79ee00bfe00a35c2885b7eb32"
         },
         "arm64": {
-            "url": "https://github.com/reidransom/jigyll/releases/download/v1.17.0/jigyll-Windows-arm64.zip",
+            "url": "https://github.com/reidransom/jigyll/releases/download/v1.18.0/jigyll-Windows-arm64.zip",
             "bin": [
                 "jigyll.exe"
             ],
-            "hash": "891b0bb7c78423cacad3782508cec228e08085169f98284b9adfb05ea613c975"
+            "hash": "fe07aa4ecb7fce2218ef71ed8d8e7a2c1eb55e8c58c0e8723bb33b8022b8d220"
         }
     },
     "homepage": "https://src.r2ware.dev/reid/jigyll",
